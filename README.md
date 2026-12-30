@@ -1,13 +1,10 @@
 # Deploy to Layero — GitHub Action
 
-> **Layero** — российская платформа хостинга и деплоя фронтенд-приложений.
-> Деплой одной командой `npx layero deploy`, серверы и CDN внутри России,
-> поддержка Next.js / Vite / Astro / SvelteKit / Nuxt и деплой прямо из
-> AI-агентов (Cursor, Claude Code).
+> **Layero** — облачная платформа для сайтов, API, ботов и приложений.
+> Запускайте деплой из GitHub Actions после проверок проекта. Передайте
+> исходный код для сборки на Layero или опубликуйте готовую папку со статикой.
 
 🌐 Сайт: <https://layero.ru> · 📚 Документация: <https://docs.layero.ru> · 📦 npm: <https://www.npmjs.com/package/layero>
-
-Публикует сайт или приложение на Layero из GitHub Actions.
 
 📖 Полное руководство в документации: **[Деплой из GitHub Actions](https://docs.layero.ru/cli/github-actions)**
 

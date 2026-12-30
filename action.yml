@@ -1,5 +1,5 @@
 name: 'Deploy to Layero'
-description: 'Deploy a site or app to Layero — hosting with servers and CDN inside Russia. Works with any framework or a prebuilt directory.'
+description: 'Deploy websites and applications to Layero from GitHub Actions. Build in the cloud or publish prebuilt artifacts.'
 author: 'Layero'
 
 branding:
